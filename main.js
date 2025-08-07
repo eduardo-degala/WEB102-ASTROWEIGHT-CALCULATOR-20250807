@@ -45,7 +45,6 @@ function handleClickEvent(e) {
 document.getElementById('calculate-button').onclick = handleClickEvent;
 */
 
-
 //SOLUTION #2, object array (NPM TEST - checks good 20250807)
 var planets = [
     { name: 'Pluto', gravity: 0.06 },
@@ -93,7 +92,7 @@ function handleClickEvent(e) {
 
 document.getElementById('calculate-button').onclick = handleClickEvent;
 
-/*
+/* NOTES
 var planets = [ //array of objects
         { name: 'Pluto', gravity: 0.06}, 
         { name: 'Neptune', gravity: 1.148}, 
