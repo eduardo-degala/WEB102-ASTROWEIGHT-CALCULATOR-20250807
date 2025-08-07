@@ -1,15 +1,40 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="eng">
 <head>
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- Write your markup here  -->
 
-  <script src="main.js" charset="utf-8"></script>
+<h1>I'm an Astro Weight Calculator!</h1>
+
+<label for="user-weight">Enter Your Weight:</label>
+  <input id="user-weight" type="text" placeholder="Weight (lbs)" />
+
+<label for="planets">Select A Planet:</label>
+  <select id="planets"> <!--
+    <option value="Pluto">Pluto</option>
+    <option value="Neptune">Neptune</option>
+    <option value="Uranus">Uranus</option>
+    <option value="Saturn">Saturn</option>
+    <option value="Jupiter">Jupiter</option>
+    <option value="Mars">Mars</option>
+    <option value="Moon">Moon</option>
+    <option value="Earth">Earth</option>
+    <option value="Venus">Venus</option>
+    <option value="Mercury">Mercury</option>
+    <option value="Sun">"Sun</option> -->
+  </select>
+
+<p id="output"></p>
+<!--<p id="output">If you were on ${planetName}, you would weigh ${results}lbs!</p>-->
+
+<button id="calculate-button" onclick="handleClickEvent">Calculate</button>
+
+<script src="main.js" charset="utf-8"></script>
+
 </body>
 
 </html>
