@@ -3,13 +3,35 @@
 <head>
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<video
+  autoPlay
+  muted
+  loop
+  class="background-video"
+>
+  <source src="/BACKGROUND-GALAXY.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
+
+<audio 
+  class="audio-player"
+  controls
+  preload="auto">
+  <source src="/SOUND-GALAXY.mp3" type="audio/mpeg" />
+  Your browser does not support the audio element.
+  </audio>
+
+
+<div class="content">
 <h1>I'm an Astro Weight Calculator!</h1>
 
+<div class="input-container">
 <label for="user-weight">Enter Your Weight:</label>
   <input id="user-weight" type="text" placeholder="Weight (lbs)" />
 
@@ -28,12 +50,23 @@
     <option value="Sun">"Sun</option> -->
   </select>
 
-<p id="output"></p>
-<!--<p id="output">If you were on ${planetName}, you would weigh ${results}lbs!</p>-->
-
 <button id="calculate-button" onclick="handleClickEvent">Calculate</button>
 
+<p id="output"></p>
+<!--<p id="output">If you were on ${planetName}, you would weigh ${results}lbs!</p>-->
+</div>
+</div>
+
 <script src="main.js" charset="utf-8"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const audio = document.querySelector('.audio-player');
+    // Play only after user interaction
+    document.body.addEventListener('click', () => {
+      audio.play();
+    }, { once: true });
+  });</script>
+
 
 </body>
 

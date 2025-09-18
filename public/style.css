@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+   background-color: black; 
+}
+
+h1 {
+    color: orange;
+    font:  bold;
+    text-align: center;
+}
+
+label {
+    color: white;
+}
+
+select {
+    color: black;
+    background-color: white;
+}
+
+option {
+    color: white;
+}
+
+p {
+    color: white;
+    font: bold;
+}
+
+#output {
+    color: red;
+    font: bold;
+    text-align: center;
+}
+
+#calculate-button {
+    background-color: orange;
+    color: white;
+    text-align: center;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* space between elements */
+    width: 200px;
+    margin: 0 auto; /* center horizontally */
+    padding: 20px;
+}
+
+
+.input-container label {
+    margin-bottom: 0px;
+}
+.input-container input {
+    margin-bottom: 30px;
+}
+
+.input-container select {
+    margin-bottom: 30px;
+}
+.input-container button {
+    margin-bottom: 10px; /* default space between items */
+}
+
+/* Extra space above the output */
+#calculate-button {
+    margin-bottom: 30px; /* more space before the response */
+}
+
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* keep it horizontally centered */
+  justify-content: flex-start; /* move content to the top */
+  padding: 2rem;
+  text-align: center;
+  padding-top: 3rem;          /* extra spacing from top */
+}
+
+.audio-player {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+  transform: scale(0.8); /* 80% of original size */
+  transform-origin: bottom left; /* scale from bottom left corner */
+  opacity: 0.5;                /* 50% transparent */
+  transition: opacity 0.3s ease;  /* smooth fade if opacity changes */
+}
+
+/* Mobile styles */
+@media (max-width: 600px) {
+  .input-container {
+    padding: 1rem;
+  }
+

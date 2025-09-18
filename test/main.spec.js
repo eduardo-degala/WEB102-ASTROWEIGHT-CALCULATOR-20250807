@@ -3,7 +3,9 @@ const nodeStatic = require('node-static');
 const http = require('http');
 
 const PORT = 8888;
-const url = `http://localhost:${PORT}/index.html`;
+//const url = `http://localhost:${PORT}/index.html`;
+//const url = 'http://localhost:8888/index.html'; USE THIS FOR "NPM RUN TEST"
+const url = 'http://localhost:8888/public/index.html';
 
 let server;
 
@@ -11,6 +13,7 @@ test.setTimeout(5000);
 
 test.beforeAll(async () => {
   const file = new nodeStatic.Server('./', { cache: 0 });
+  //const file = new nodeStatic.Server('./public', { cache: 0 }); USE THIS FOR "NPM RUN TEST"
   server = http.createServer((req, res) => {
     req.addListener('end', () => {
       file.serve(req, res);
